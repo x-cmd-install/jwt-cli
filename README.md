@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,523 · **Forks**: 82 · **Open issues**: 84 · **Contributors**: 29
+- **Stars**: 1,523 · **Forks**: 82 · **Open issues**: 85 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 338 · **Open PRs**: 10 · **Closed issues**: 63 · **Open issues**: 21 · **Commits**: 452
+- **Releases**: 42 · **Merged PRs**: 338 · **Open PRs**: 10 · **Closed issues**: 63 · **Open issues**: 22 · **Commits**: 452
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 3 | 1 | 0 | 0 | 3 |
-| last60d | 2026-09-30 | 0 | 4 | 1 | 0 | 0 | 4 |
-| 90d | 2026-08-31 | 0 | 6 | 2 | 0 | 0 | 6 |
-| last180d | 2026-06-02 | 0 | 15 | 2 | 0 | 0 | 15 |
-| 360d | 2025-12-04 | 0 | 33 | 4 | 1 | 1 | 34 |
-| last720d | 2024-12-09 | 0 | 80 | 7 | 3 | 6 | 85 |
+| 30d | 2026-10-31 | 0 | 3 | 1 | 0 | 1 | 3 |
+| last60d | 2026-10-01 | 0 | 4 | 1 | 0 | 1 | 4 |
+| 90d | 2026-09-01 | 0 | 6 | 1 | 0 | 1 | 6 |
+| last180d | 2026-06-03 | 0 | 15 | 2 | 0 | 1 | 15 |
+| 360d | 2025-12-05 | 0 | 33 | 4 | 1 | 2 | 34 |
+| last720d | 2024-12-10 | 0 | 80 | 7 | 3 | 7 | 85 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for jwt-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:05:16Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:38:59Z._
