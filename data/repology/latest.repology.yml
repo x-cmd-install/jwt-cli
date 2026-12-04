@@ -216,7 +216,7 @@
     - robert@rycee.net
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: jwt-cli
   visiblename: jwt-cli
   version: 6.2.0
@@ -227,15 +227,15 @@
     - robert@rycee.net
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: jwt-cli
-  binname: jwt-cli
   visiblename: jwt-cli
   version: 6.2.0
-  origversion: 6.2.0-1
+  origversion: null
   status: newest
-  summary: A super fast CLI tool to decode and encode JWTs
+  summary: Super fast CLI tool to decode and encode JWTs
+  maintainers:
+    - robert@rycee.net
   licenses:
     - MIT
 - repo: scoop
