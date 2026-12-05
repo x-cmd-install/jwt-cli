@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,523 · **Forks**: 83 · **Open issues**: 85 · **Contributors**: 29
+- **Stars**: 1,522 · **Forks**: 83 · **Open issues**: 85 · **Contributors**: 29
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 4 | 1 | 0 | 1 | 4 |
-| last60d | 2026-10-05 | 0 | 5 | 1 | 0 | 1 | 5 |
-| 90d | 2026-09-05 | 0 | 7 | 1 | 0 | 1 | 7 |
-| last180d | 2026-06-07 | 0 | 16 | 2 | 0 | 1 | 16 |
-| 360d | 2025-12-09 | 0 | 34 | 4 | 1 | 2 | 35 |
-| last720d | 2024-12-14 | 0 | 81 | 7 | 3 | 6 | 86 |
+| 30d | 2026-11-05 | 0 | 4 | 1 | 0 | 1 | 4 |
+| last60d | 2026-10-06 | 0 | 5 | 1 | 0 | 1 | 5 |
+| 90d | 2026-09-06 | 0 | 7 | 1 | 0 | 1 | 7 |
+| last180d | 2026-06-08 | 0 | 16 | 2 | 0 | 1 | 16 |
+| 360d | 2025-12-10 | 0 | 34 | 4 | 1 | 2 | 35 |
+| last720d | 2024-12-15 | 0 | 81 | 7 | 3 | 6 | 86 |
 
 ## Release assets
 
@@ -77,17 +77,6 @@ Lowest-scoring checks:
 | [jwt-windows.sha256](https://github.com/mike-engel/jwt-cli/releases/download/6.2.0/jwt-windows.sha256) | 65 B | `native/win/x64` |
 | [jwt-windows.tar.gz](https://github.com/mike-engel/jwt-cli/releases/download/6.2.0/jwt-windows.tar.gz) | 1.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **23** distros on [repology.org](https://repology.org/project/jwt-cli). **20** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `6.2.0` | ✅ latest |
-| Homebrew | `6.2.0` | ✅ latest |
-| Nix unstable | `6.2.0` | ✅ latest |
-| Alpine edge | `6.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for jwt-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jwt-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +86,4 @@ Install metadata for jwt-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:49:34Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:23:26Z._
