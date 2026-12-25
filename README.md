@@ -24,16 +24,6 @@ Total: **2,324** lines of code across **15** files in the top 5 languages.
 | Yaml | 52 | 21 | 13 | 1 |
 | Toml | 32 | 0 | 3 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **3 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/1 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/mike-engel/jwt-cli>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 3 | 2 | 0 | 1 | 3 |
-| last60d | 2026-10-25 | 0 | 6 | 3 | 0 | 1 | 6 |
-| 90d | 2026-09-25 | 0 | 7 | 3 | 0 | 1 | 7 |
-| last180d | 2026-06-27 | 0 | 17 | 4 | 0 | 1 | 17 |
-| 360d | 2025-12-29 | 0 | 35 | 6 | 1 | 2 | 36 |
-| last720d | 2025-01-03 | 0 | 82 | 9 | 3 | 6 | 84 |
+| 30d | 2026-11-25 | 0 | 3 | 2 | 0 | 1 | 3 |
+| last60d | 2026-10-26 | 0 | 6 | 3 | 0 | 1 | 6 |
+| 90d | 2026-09-26 | 0 | 7 | 3 | 0 | 1 | 7 |
+| last180d | 2026-06-28 | 0 | 17 | 4 | 0 | 1 | 17 |
+| 360d | 2025-12-30 | 0 | 35 | 6 | 1 | 2 | 36 |
+| last720d | 2025-01-04 | 0 | 82 | 9 | 3 | 6 | 84 |
 
 ## Release assets
 
@@ -86,4 +76,4 @@ Install metadata for jwt-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:02Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:05:31Z._
